@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f8f4ef" />
+    <title>A little question</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,600;1,600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <section class="card" id="inviteCard" aria-labelledby="question">
+        <div class="date-mark" aria-hidden="true">
+          <span class="date-mark__sun"></span>
+          <span class="date-mark__day">SAT</span>
+          <span class="date-mark__number">02</span>
+        </div>
+
+        <div class="copy">
+          <p class="eyebrow">A little date proposal</p>
+          <h1 id="question">Moumi, would you like to go out with me?</h1>
+          <p class="details">
+            Dinner, a slow walk, and good conversation.<br />
+            2nd January 2027 at 7:00 PM?
+          </p>
+
+          <div class="actions" id="actions">
+            <button class="button button--yes" id="yesButton" type="button">
+              Yes, I'd love to
+            </button>
+            <button class="button button--no" id="noButton" type="button">
+              Maybe not
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="success" id="success" aria-live="polite" hidden>
+        <div class="success__heart" aria-hidden="true">♥</div>
+        <p class="eyebrow">It's a date</p>
+        <h2>Perfect. 2nd January 2027 at 7.</h2>
+        <p>I can't wait to see you.</p>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
